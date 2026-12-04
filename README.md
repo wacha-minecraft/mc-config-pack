@@ -9,6 +9,10 @@ regenerated, and `pack/tools/generate-pack.js` for the generation logic.
 
 ## For players
 
+**Windows の参加者は [`installer/wacha-install.bat`](installer/) をダブルクリックするだけで、Java・Fabric・ランチャーのプロファイル・MOD までまとめて導入できます。** 詳しくは [installer/README.md](installer/README.md) を参照してください。
+
+手動で導入する場合:
+
 ```
 java -jar packwiz-installer-bootstrap.jar https://raw.githubusercontent.com/wacha-minecraft/mc-config-pack/main/pack.toml
 ```
