@@ -1,0 +1,8 @@
+name = "wacha_items"
+filename = "wacha_items-0.1.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/wacha-minecraft/mc-config-pack/releases/download/mirrors/wacha_items-0.1.0.jar"
+hash-format = "sha256"
+hash = "b1a7a5a9b0a4e5b81636f5e66c590c6e4650d1d1b6fd689cb7e5c7fdc0deed4e"

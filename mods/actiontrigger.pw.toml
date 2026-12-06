@@ -1,0 +1,8 @@
+name = "actiontrigger"
+filename = "actiontrigger-0.1.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/wacha-minecraft/mc-config-pack/releases/download/mirrors/actiontrigger-0.1.0.jar"
+hash-format = "sha256"
+hash = "9c49c927877211779655b080eed7bbf4e6ef94958f3a3b506be72b93250221b8"

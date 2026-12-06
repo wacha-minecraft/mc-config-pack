@@ -1,6 +1,11 @@
 hash-format = "sha256"
 
 [[files]]
+file = "mods/actiontrigger.pw.toml"
+hash = "50739df072051d74eb4499a1a8ee56c4facd771e804ec01f1f4fd7ee442f7386"
+metafile = true
+
+[[files]]
 file = "mods/architectury.pw.toml"
 hash = "18d4727c579d057e5214202ada0c7e850d5d828216a358b743b496cfc1332192"
 metafile = true
@@ -223,6 +228,11 @@ metafile = true
 [[files]]
 file = "mods/spark.pw.toml"
 hash = "9bdd041fb29ab003ef5bb1f0ba53516847e32e3010a3fce247f743fc98e08a6b"
+metafile = true
+
+[[files]]
+file = "mods/wacha-items.pw.toml"
+hash = "42358adee7d3dade25221075cf3c0ed2a23a2cfdf2c1313c092262fb48c126c5"
 metafile = true
 
 [[files]]
