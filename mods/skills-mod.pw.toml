@@ -1,8 +1,8 @@
 name = "skills_mod"
-filename = "skills_mod-0.3.0.jar"
+filename = "skills_mod-0.3.1.jar"
 side = "both"
 
 [download]
-url = "https://github.com/wacha-minecraft/mc-config-pack/releases/download/mirrors/skills_mod-0.3.0.jar"
+url = "https://github.com/wacha-minecraft/mc-config-pack/releases/download/mirrors/skills_mod-0.3.1.jar"
 hash-format = "sha256"
-hash = "d44a59da825459b95399763eaa220321047d51a603c29d4ef2972fe7aa72d0e1"
+hash = "21b56cdc49f93d5b398012ee282eae4565bfdedd1ca14fe7288a3c0d2e9ef7f8"

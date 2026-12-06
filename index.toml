@@ -27,7 +27,7 @@ metafile = true
 
 [[files]]
 file = "mods/card-collection.pw.toml"
-hash = "cc74ee886a65432fd642e862e41a0fa874c4016a155094d55f0fe9e668680cd9"
+hash = "323f3569381f41bfc2db122203cf9c03013e11b5cc73b8cfbb031530db4a6271"
 metafile = true
 
 [[files]]
@@ -212,7 +212,7 @@ metafile = true
 
 [[files]]
 file = "mods/skills-mod.pw.toml"
-hash = "e82d66e4aa5c3a5a37e67f88ef388a7a53e463af42d41fd05e7029ab938d5b75"
+hash = "0ac4688b1594d9b2278b7d87307562b86c1b2741918e62dc2a92a01fa6a9e6d2"
 metafile = true
 
 [[files]]
