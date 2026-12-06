@@ -212,7 +212,7 @@ metafile = true
 
 [[files]]
 file = "mods/skills-mod.pw.toml"
-hash = "0ac4688b1594d9b2278b7d87307562b86c1b2741918e62dc2a92a01fa6a9e6d2"
+hash = "98fdfcdc454478d087198c4222636eaaa6ea1624a2d08b407616d0d2bd7802a2"
 metafile = true
 
 [[files]]
