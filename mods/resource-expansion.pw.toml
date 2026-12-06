@@ -1,8 +1,8 @@
 name = "resource_expansion"
-filename = "resource_expansion-0.3.0.jar"
+filename = "resource_expansion-0.3.1.jar"
 side = "both"
 
 [download]
-url = "https://github.com/wacha-minecraft/mc-config-pack/releases/download/mirrors/resource_expansion-0.3.0.jar"
+url = "https://github.com/wacha-minecraft/mc-config-pack/releases/download/mirrors/resource_expansion-0.3.1.jar"
 hash-format = "sha256"
-hash = "8854f1897bd1d819e6d9d75a9cac99fc76ada767e79b46f100b39a1291b04e33"
+hash = "ae208daeb14242fa573659ab53c8583224919f99a003b16675ddecb80b2c073f"

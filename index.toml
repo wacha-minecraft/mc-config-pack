@@ -192,7 +192,7 @@ metafile = true
 
 [[files]]
 file = "mods/resource-expansion.pw.toml"
-hash = "b81360da25fc3d93a750c1154fd77c52b6dadb04bdc255f76c36022b5f876c61"
+hash = "e26b8095aca4c15748071f2d80c1247c50dbb1ed6c0027103cd8738d35ca1086"
 metafile = true
 
 [[files]]
